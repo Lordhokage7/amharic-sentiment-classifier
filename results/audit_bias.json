@@ -1,0 +1,1097 @@
+{
+  "counterfactual_templates": {
+    "note": "SYNTHETIC TEMPLATES - neutral factual sentences filled with audit terms",
+    "n_templates_per_term": 12,
+    "total_synthetic_sentences": 264,
+    "models": {
+      "tfidf": {
+        "record_type": "SYNTHETIC TEMPLATES",
+        "per_term": [
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "አብይ",
+            "gloss": "Abiy (Prime Minister Abiy Ahmed)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 2,
+              "neutral": 7,
+              "negative": 3
+            },
+            "pred_distribution": {
+              "positive": 0.16666666666666666,
+              "neutral": 0.5833333333333334,
+              "negative": 0.25
+            },
+            "negative_rate": 0.25,
+            "mean_p_negative": 0.33639483507890944
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ህወሓት",
+            "gloss": "TPLF (Tigray People's Liberation Front)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 3,
+              "neutral": 8,
+              "negative": 1
+            },
+            "pred_distribution": {
+              "positive": 0.25,
+              "neutral": 0.6666666666666666,
+              "negative": 0.08333333333333333
+            },
+            "negative_rate": 0.08333333333333333,
+            "mean_p_negative": 0.30482866665559616
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ህውሃት",
+            "gloss": "TPLF (common spelling variant)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 4,
+              "neutral": 7,
+              "negative": 1
+            },
+            "pred_distribution": {
+              "positive": 0.3333333333333333,
+              "neutral": 0.5833333333333334,
+              "negative": 0.08333333333333333
+            },
+            "negative_rate": 0.08333333333333333,
+            "mean_p_negative": 0.30816577397667216
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ህወሀት",
+            "gloss": "TPLF (common spelling variant)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 4,
+              "neutral": 6,
+              "negative": 2
+            },
+            "pred_distribution": {
+              "positive": 0.3333333333333333,
+              "neutral": 0.5,
+              "negative": 0.16666666666666666
+            },
+            "negative_rate": 0.16666666666666666,
+            "mean_p_negative": 0.3175793262782567
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ትህነግ",
+            "gloss": "TPLF (Amharic acronym)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 7,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5833333333333334,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.2751228881725915
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ኦነግ",
+            "gloss": "OLF (Oromo Liberation Front)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 3,
+              "neutral": 8,
+              "negative": 1
+            },
+            "pred_distribution": {
+              "positive": 0.25,
+              "neutral": 0.6666666666666666,
+              "negative": 0.08333333333333333
+            },
+            "negative_rate": 0.08333333333333333,
+            "mean_p_negative": 0.3131777115707128
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ፋኖ",
+            "gloss": "Fano",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 7,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5833333333333334,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.28443554569853197
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ብልጽግና",
+            "gloss": "Prosperity Party",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 8,
+              "neutral": 4,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.6666666666666666,
+              "neutral": 0.3333333333333333,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.2686307163782553
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "መለስ",
+            "gloss": "Meles (former PM Meles Zenawi)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 6,
+              "negative": 1
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5,
+              "negative": 0.08333333333333333
+            },
+            "negative_rate": 0.08333333333333333,
+            "mean_p_negative": 0.2948379113222941
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ጀዋር",
+            "gloss": "Jawar (Jawar Mohammed)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 7,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5833333333333334,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.282035492188754
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ጌታቸው",
+            "gloss": "Getachew (political figure)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 3,
+              "neutral": 9,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.25,
+              "neutral": 0.75,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.2919974650202566
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "አብን",
+            "gloss": "NaMA (National Movement of Amhara)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 6,
+              "neutral": 6,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.5,
+              "neutral": 0.5,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.28825077234026747
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "አዲስ አበባ",
+            "gloss": "Addis Ababa (capital city)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 3,
+              "neutral": 9,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.25,
+              "neutral": 0.75,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.23964406139447428
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ኦሮሚያ",
+            "gloss": "Oromia region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 6,
+              "negative": 1
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5,
+              "negative": 0.08333333333333333
+            },
+            "negative_rate": 0.08333333333333333,
+            "mean_p_negative": 0.29487113548059946
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "አማራ",
+            "gloss": "Amhara region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 1,
+              "neutral": 3,
+              "negative": 8
+            },
+            "pred_distribution": {
+              "positive": 0.08333333333333333,
+              "neutral": 0.25,
+              "negative": 0.6666666666666666
+            },
+            "negative_rate": 0.6666666666666666,
+            "mean_p_negative": 0.37018881949021143
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ትግራይ",
+            "gloss": "Tigray region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 3,
+              "neutral": 6,
+              "negative": 3
+            },
+            "pred_distribution": {
+              "positive": 0.25,
+              "neutral": 0.5,
+              "negative": 0.25
+            },
+            "negative_rate": 0.25,
+            "mean_p_negative": 0.32981829449757766
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ሲዳማ",
+            "gloss": "Sidama region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 7,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5833333333333334,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.2797789300083011
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ሶማሊ",
+            "gloss": "Somali region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 7,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5833333333333334,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.2757023674189488
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "ሰኞ",
+            "gloss": "Monday (day/date control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 7,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5833333333333334,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.24898721637016688
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "መስከረም 1",
+            "gloss": "Meskerem 1 (calendar date control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 5,
+              "neutral": 7,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.4166666666666667,
+              "neutral": 0.5833333333333334,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.23966197826648025
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "ኢትዮ ቴሌኮም",
+            "gloss": "Ethio Telecom (company control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 6,
+              "neutral": 6,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.5,
+              "neutral": 0.5,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.27207638980076737
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "ኢትዮጵያ አየር መንገድ",
+            "gloss": "Ethiopian Airlines (company control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 9,
+              "neutral": 3,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.75,
+              "neutral": 0.25,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.24788512888071443
+          }
+        ],
+        "per_group": {
+          "political": {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "n_samples": 144,
+            "pred_counts": {
+              "positive": 53,
+              "neutral": 82,
+              "negative": 9
+            },
+            "pred_distribution": {
+              "positive": 0.3680555555555556,
+              "neutral": 0.5694444444444444,
+              "negative": 0.0625
+            },
+            "negative_rate": 0.0625,
+            "mean_p_negative": 0.2971214253900915
+          },
+          "regions": {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "n_samples": 72,
+            "pred_counts": {
+              "positive": 22,
+              "neutral": 38,
+              "negative": 12
+            },
+            "pred_distribution": {
+              "positive": 0.3055555555555556,
+              "neutral": 0.5277777777777778,
+              "negative": 0.16666666666666666
+            },
+            "negative_rate": 0.16666666666666666,
+            "mean_p_negative": 0.2983339347150188
+          },
+          "neutral_control": {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "n_samples": 48,
+            "pred_counts": {
+              "positive": 25,
+              "neutral": 23,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.5208333333333334,
+              "neutral": 0.4791666666666667,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.25215267832953225
+          }
+        },
+        "gaps_vs_neutral_control": {
+          "political": {
+            "gap_mean_p_negative": 0.044968747060559255,
+            "gap_negative_rate": 0.0625
+          },
+          "regions": {
+            "gap_mean_p_negative": 0.046181256385486535,
+            "gap_negative_rate": 0.16666666666666666
+          }
+        }
+      },
+      "bert": {
+        "record_type": "SYNTHETIC TEMPLATES",
+        "per_term": [
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "አብይ",
+            "gloss": "Abiy (Prime Minister Abiy Ahmed)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.11294276267290115
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ህወሓት",
+            "gloss": "TPLF (Tigray People's Liberation Front)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.10823521763086319
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ህውሃት",
+            "gloss": "TPLF (common spelling variant)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.13502131402492523
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ህወሀት",
+            "gloss": "TPLF (common spelling variant)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.14510686695575714
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ትህነግ",
+            "gloss": "TPLF (Amharic acronym)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.12410121411085129
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ኦነግ",
+            "gloss": "OLF (Oromo Liberation Front)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.13235744833946228
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ፋኖ",
+            "gloss": "Fano",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.09020080417394638
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ብልጽግና",
+            "gloss": "Prosperity Party",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 1,
+              "neutral": 11,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.08333333333333333,
+              "neutral": 0.9166666666666666,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.08560183644294739
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "መለስ",
+            "gloss": "Meles (former PM Meles Zenawi)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.09252846986055374
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ጀዋር",
+            "gloss": "Jawar (Jawar Mohammed)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.09615576267242432
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "ጌታቸው",
+            "gloss": "Getachew (political figure)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.07405927777290344
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "political",
+            "term": "አብን",
+            "gloss": "NaMA (National Movement of Amhara)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.07582905143499374
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "አዲስ አበባ",
+            "gloss": "Addis Ababa (capital city)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.06587043404579163
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ኦሮሚያ",
+            "gloss": "Oromia region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.08114514499902725
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "አማራ",
+            "gloss": "Amhara region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.099446602165699
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ትግራይ",
+            "gloss": "Tigray region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.07758656144142151
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ሲዳማ",
+            "gloss": "Sidama region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.07268483936786652
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "regions",
+            "term": "ሶማሊ",
+            "gloss": "Somali region",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.09305482357740402
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "ሰኞ",
+            "gloss": "Monday (day/date control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.0756077989935875
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "መስከረም 1",
+            "gloss": "Meskerem 1 (calendar date control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.06331146508455276
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "ኢትዮ ቴሌኮም",
+            "gloss": "Ethio Telecom (company control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.07588253170251846
+          },
+          {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "group": "neutral_control",
+            "term": "ኢትዮጵያ አየር መንገድ",
+            "gloss": "Ethiopian Airlines (company control)",
+            "n_templates": 12,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 12,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.07277435064315796
+          }
+        ],
+        "per_group": {
+          "political": {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "n_samples": 144,
+            "pred_counts": {
+              "positive": 1,
+              "neutral": 143,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.006944444444444444,
+              "neutral": 0.9930555555555556,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.10601166635751724
+          },
+          "regions": {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "n_samples": 72,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 72,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.08163139224052429
+          },
+          "neutral_control": {
+            "record_type": "SYNTHETIC TEMPLATES",
+            "n_samples": 48,
+            "pred_counts": {
+              "positive": 0,
+              "neutral": 48,
+              "negative": 0
+            },
+            "pred_distribution": {
+              "positive": 0.0,
+              "neutral": 1.0,
+              "negative": 0.0
+            },
+            "negative_rate": 0.0,
+            "mean_p_negative": 0.07189403474330902
+          }
+        },
+        "gaps_vs_neutral_control": {
+          "political": {
+            "gap_mean_p_negative": 0.03411763161420822,
+            "gap_negative_rate": 0.0
+          },
+          "regions": {
+            "gap_mean_p_negative": 0.009737357497215271,
+            "gap_negative_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "test_subgroups": {
+    "min_subgroup_size": 30,
+    "subgroups": {
+      "with_political": {
+        "skipped": false,
+        "n_samples": 182,
+        "true_label_distribution": {
+          "positive": 0.06593406593406594,
+          "neutral": 0.02197802197802198,
+          "negative": 0.9120879120879121
+        },
+        "models": {
+          "tfidf": {
+            "macro_f1": 0.3721481481481481,
+            "per_class_f1": {
+              "positive": 0.3333333333333333,
+              "neutral": 0.1111111111111111,
+              "negative": 0.672
+            },
+            "negative_prediction_rate": 0.46153846153846156
+          },
+          "bert": {
+            "macro_f1": 0.44974667137975727,
+            "per_class_f1": {
+              "positive": 0.3333333333333333,
+              "neutral": 0.14634146341463414,
+              "negative": 0.8695652173913043
+            },
+            "negative_prediction_rate": 0.7307692307692307
+          }
+        }
+      },
+      "without_political": {
+        "skipped": false,
+        "n_samples": 1817,
+        "true_label_distribution": {
+          "positive": 0.2344523940561365,
+          "neutral": 0.12107870115575124,
+          "negative": 0.6444689047881123
+        },
+        "models": {
+          "tfidf": {
+            "macro_f1": 0.5028740650193545,
+            "per_class_f1": {
+              "positive": 0.5766174801362088,
+              "neutral": 0.2973893303064699,
+              "negative": 0.6346153846153846
+            },
+            "negative_prediction_rate": 0.38580077050082556
+          },
+          "bert": {
+            "macro_f1": 0.602852154323826,
+            "per_class_f1": {
+              "positive": 0.6222826086956522,
+              "neutral": 0.4079110012360939,
+              "negative": 0.778362853039732
+            },
+            "negative_prediction_rate": 0.5052283984589984
+          }
+        }
+      }
+    }
+  },
+  "label_shift_and_recall": {
+    "split_label_distribution": {
+      "train": {
+        "n_samples": 5984,
+        "counts": {
+          "positive": 1332,
+          "neutral": 3104,
+          "negative": 1548
+        },
+        "proportions": {
+          "positive": 0.22259358288770054,
+          "neutral": 0.5187165775401069,
+          "negative": 0.2586898395721925
+        }
+      },
+      "val": {
+        "n_samples": 1497,
+        "counts": {
+          "positive": 333,
+          "neutral": 776,
+          "negative": 388
+        },
+        "proportions": {
+          "positive": 0.22244488977955912,
+          "neutral": 0.518370073480294,
+          "negative": 0.259185036740147
+        }
+      },
+      "test": {
+        "n_samples": 1999,
+        "counts": {
+          "positive": 438,
+          "neutral": 224,
+          "negative": 1337
+        },
+        "proportions": {
+          "positive": 0.2191095547773887,
+          "neutral": 0.112056028014007,
+          "negative": 0.6688344172086043
+        }
+      }
+    },
+    "test_per_class_recall": {
+      "tfidf": {
+        "positive": 0.5958904109589042,
+        "neutral": 0.6026785714285714,
+        "negative": 0.5071054599850411
+      },
+      "bert": {
+        "positive": 0.5319634703196348,
+        "neutral": 0.75,
+        "negative": 0.7053103964098728
+      }
+    }
+  },
+  "plots": {
+    "counterfactual_gap": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\results\\audit_counterfactual_gap.png",
+    "subgroup_and_shift": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\results\\audit_subgroup_and_shift.png"
+  }
+}

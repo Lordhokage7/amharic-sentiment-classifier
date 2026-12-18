@@ -1,0 +1,442 @@
+{
+  "self_collected_included": true,
+  "aggregate": {
+    "total_rows_scanned": 9663,
+    "rows_affected": 1245,
+    "pii_counts": {
+      "email": 0,
+      "url": 0,
+      "phone": 0,
+      "handle": 1861
+    }
+  },
+  "per_split": {
+    "afrisenti_train": {
+      "total_rows_scanned": 5984,
+      "rows_affected": 0,
+      "total_pii_matches": 0,
+      "pii_counts": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      },
+      "rows_affected_by_type": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      }
+    },
+    "afrisenti_val": {
+      "total_rows_scanned": 1497,
+      "rows_affected": 0,
+      "total_pii_matches": 0,
+      "pii_counts": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      },
+      "rows_affected_by_type": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      }
+    },
+    "afrisenti_test": {
+      "total_rows_scanned": 1999,
+      "rows_affected": 1245,
+      "total_pii_matches": 1861,
+      "pii_counts": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 1861
+      },
+      "rows_affected_by_type": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 1245
+      }
+    },
+    "self_collected": {
+      "total_rows_scanned": 183,
+      "rows_affected": 0,
+      "total_pii_matches": 0,
+      "pii_counts": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      },
+      "rows_affected_by_type": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      }
+    }
+  },
+  "handle_breakdown": {
+    "per_split": {
+      "afrisenti_train": {
+        "literal_at_user_matches": 0,
+        "literal_at_user_rows": 0,
+        "other_handle_matches": 0,
+        "other_handle_rows": 0
+      },
+      "afrisenti_val": {
+        "literal_at_user_matches": 0,
+        "literal_at_user_rows": 0,
+        "other_handle_matches": 0,
+        "other_handle_rows": 0
+      },
+      "afrisenti_test": {
+        "literal_at_user_matches": 1861,
+        "literal_at_user_rows": 1245,
+        "other_handle_matches": 0,
+        "other_handle_rows": 0
+      },
+      "self_collected": {
+        "literal_at_user_matches": 0,
+        "literal_at_user_rows": 0,
+        "other_handle_matches": 0,
+        "other_handle_rows": 0
+      }
+    },
+    "other_handle_redacted_examples": []
+  },
+  "redacted_examples": {
+    "email": [],
+    "url": [],
+    "phone": [],
+    "handle": [
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ክብር እና ምስጋና ለዓለማት ፈጣሪ ይሁን'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ሲሆን ሲሆን ወንድ ትወልጅያለሽ ሳይሆ ሳይሆን ሴት ትወልጃለሽ አለ መለስ . What a stupid analysis . And posted it here . ጅልነትህ ገደብ'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ለአድዋ ተወላጅ ስልጣን ሲባል የእንደርታው እና የተንቤኑ ተወላጅ መሞት ያሳዝናል : ህውሃት ሲመቸው ዞር ብሎ አያያችሁም'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> የክተት ጥሪ ውጠት ማምጣት እንዳልቻለ እና አውንም ውጠት ልያመጣ እንደማይችል አንዱ <USER> ወጠጤ <USER> ተናገረ።'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'ሶማሊያ የአሜሪካ እና የእንግሊዝ የተቀነባበረ መፈንቅለ መንግስት አሸንፋለች። <USER> አህመድ አሊ የነፃነት በሮችን ከፈተ እና እንደገና አይዘጋም። <USER> 6ኛውን ጎሳ (ኢምፔሪ'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> የከፋ ነገር እንዲገጥማት ፀሎቴ ነው። ይቺ ሴት 110+ ሚሊዮን ህዝብ ላይ ማዕቀብ ለማስጣል ያልፈነቀለችው ድንጋይ የለም። እሱ እኮ አልበቃ ብሏት አየርመንገዱ ላይ በአይናችን እኮ ነው የመጣች.'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> <USER> Wow ሀይሌ ገ/ስላሴ ይህን ያህል ዝግ ጭንቅላት መሆኑን አላቅም ነበር:: ኢትዮጵያ ማለት ለሀይሌ መሬት ብቻ ነው እጅግ ያሳዝናል ??'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> <USER> ይህን የምትለው ሞራል አልባ በአለም ተወዳዳሪ የማይገኝለት ጭፍጨፋና ውድመት በገዛ ወገን ህዝባቸው ላይ የፈፀሙ ፍፁም ጋጠወጥ ነፍሰ ገዳይ የ'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ምንጭ ዲ/ን ዳንኤል ክብረት ብለው ቢጠቅሱ ጥሩ ነበር'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> <USER> <USER> <USER> <USER> <USER> ዝምበል አንተ የሊጥ ሌባ በ60ዎቹ ላይ ቆመው የቀሩትን አጎቶችህን ምከራቸውና ውደ 21ኛው ክፍለ ዘመን ይምጡ::'"
+      }
+    ]
+  },
+  "names_and_honorifics": {
+    "capitalized_latin_two_word_total_matches": 92,
+    "capitalized_latin_two_word_top": [
+      {
+        "pattern": "Abiy Ahmed",
+        "count": 6
+      },
+      {
+        "pattern": "Gebissa Odda",
+        "count": 2
+      },
+      {
+        "pattern": "Justice Affairs",
+        "count": 2
+      },
+      {
+        "pattern": "Advisory Council",
+        "count": 2
+      },
+      {
+        "pattern": "Happy New",
+        "count": 2
+      },
+      {
+        "pattern": "Elias Meseret",
+        "count": 2
+      },
+      {
+        "pattern": "Merera Gudina",
+        "count": 1
+      },
+      {
+        "pattern": "Realtime Photography",
+        "count": 1
+      },
+      {
+        "pattern": "Justin Mouse",
+        "count": 1
+      },
+      {
+        "pattern": "Prof Ezek",
+        "count": 1
+      },
+      {
+        "pattern": "Melas Zena",
+        "count": 1
+      },
+      {
+        "pattern": "Kaayoo Qabna",
+        "count": 1
+      },
+      {
+        "pattern": "Marco Reus",
+        "count": 1
+      },
+      {
+        "pattern": "State Department",
+        "count": 1
+      },
+      {
+        "pattern": "Angelina Jolie",
+        "count": 1
+      },
+      {
+        "pattern": "Playboi Carti",
+        "count": 1
+      },
+      {
+        "pattern": "Show Host",
+        "count": 1
+      },
+      {
+        "pattern": "New Ethiopian",
+        "count": 1
+      },
+      {
+        "pattern": "Wasihune Tesfaye",
+        "count": 1
+      },
+      {
+        "pattern": "Hyderabadi Biryani",
+        "count": 1
+      }
+    ],
+    "capitalized_latin_two_word_examples": [
+      {
+        "split": "afrisenti_train",
+        "match": "Merera Gudina",
+        "context_redacted": "...ስህተት አይደለም መቶ ስህተት ይሰራል ማን [Merera Gudina] ከጁዎር ጋር በአንድ አልጋ ላይ ይተኛሉ..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Realtime Photography",
+        "context_redacted": "⃣ [Realtime Photography] አቢሲኒያውያን ጨለንቆ ላይ በመቶዎች የሚቆጠሩ ሙስሊሞችን..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Justin Mouse",
+        "context_redacted": "የታይሊን ስዊፍት እርግማን በ [Justin Mouse] ላይ ወድቋል ስለዚህ እርሷ እርግማን ከሰይጣን..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Gebissa Odda",
+        "context_redacted": "[Gebissa Odda] ኸረ እባክህን ጊዜው ባለፈበት የቂል ለቅሶ..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Gebissa Odda",
+        "context_redacted": "[Gebissa Odda] የመሸታ ቤት ብልግናህን Twitter ላይ ይዘህ..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Prof Ezek",
+        "context_redacted": "...ተራ ይዞ እንዲሳፈር በማድረግ አዋረዱት:: ~ [Prof Ezek] …"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Melas Zena",
+        "context_redacted": "[Melas Zena] ከቤተክርስታን የልመናን ልምድ ቀስሞ ነው፣ ቁጥር..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Kaayoo Qabna",
+        "context_redacted": "...የአቢይ ተንኮል መቼም ይቅር የሚባል አደለም! [Kaayoo Qabna]"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "Marco Reus",
+        "context_redacted": "[Marco Reus] እና ሚስቱ ቡዳ እንዳይበላት ብለው ነው..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "State Department",
+        "context_redacted": "የአሜሪካ ውጭ ጉዳይ ቢሮ ( [State Department] ) በኢትዮጵያ ያሉ ዜጎቹን ፓስፖርታችሁን እንዳትሰረቁ..."
+      }
+    ],
+    "latin_honorific_total_matches": 2,
+    "latin_honorific_top": [
+      {
+        "pattern": "Prof Ezek",
+        "count": 1
+      },
+      {
+        "pattern": "PM GOD Bless",
+        "count": 1
+      }
+    ],
+    "amharic_honorific_total_matches": 231,
+    "amharic_honorific_top": [
+      {
+        "pattern": "አቶ ለማ",
+        "count": 21
+      },
+      {
+        "pattern": "ዶ/ር አብይ",
+        "count": 16
+      },
+      {
+        "pattern": "ዶ/ር ዐቢይ",
+        "count": 7
+      },
+      {
+        "pattern": "አቶ ተገኔ",
+        "count": 6
+      },
+      {
+        "pattern": "አቶ ጌታቸው",
+        "count": 5
+      },
+      {
+        "pattern": "አቶ ልደቱ",
+        "count": 4
+      },
+      {
+        "pattern": "ፕሮፌሰር መረራ",
+        "count": 4
+      },
+      {
+        "pattern": "ፕሮፌሰር ብርሃኑ",
+        "count": 4
+      },
+      {
+        "pattern": "አቶ ታዬ",
+        "count": 4
+      },
+      {
+        "pattern": "ወ/ሮ ዳግማዊት",
+        "count": 3
+      },
+      {
+        "pattern": "ዶ/ር ዐብይ",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ አብይ",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ ለማን",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ ወርቁ",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ አንዳርጋቸው",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ ያሬድ",
+        "count": 2
+      },
+      {
+        "pattern": "ዶ/ር አበይ",
+        "count": 2
+      },
+      {
+        "pattern": "አቶ አብዱልሃይ",
+        "count": 2
+      },
+      {
+        "pattern": "ፕሮፌሰር ክራውስ",
+        "count": 2
+      },
+      {
+        "pattern": "አቶ ዮናስ",
+        "count": 2
+      }
+    ],
+    "amharic_honorific_examples": [
+      {
+        "split": "afrisenti_train",
+        "match": "ፕሮፌሰር መስፍን",
+        "context_redacted": "መደመር የተንፈራጠጠ ሀሳብ ነው [ፕሮፌሰር መስፍን] ወልደማርያም"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "አቶ ያሬድ",
+        "context_redacted": "Hahaha.....ሟርተኛ አትሁን እንጂ [አቶ ያሬድ] ? ገናን ሳላከብር አታሟርትብኝ እንጂ?"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "ፕሮፌሰር ኢሊችን",
+        "context_redacted": "[ፕሮፌሰር ኢሊችን] የአመቱ በጎ ሰው ብሎ የሸለመ ሰው..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "ፕሮፌሰር እውቅና",
+        "context_redacted": "...መርዝ በጥብጦ ነው የሚያጠጣህ። ለዚያ አይሁድ [ፕሮፌሰር እውቅና] ሰጥቶ መ…"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "አቶ ልደቱና",
+        "context_redacted": "ደብዳቤ ለ [አቶ ልደቱና] ይልቃል ማለት ብቻ ነበር የቀራቸው።"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "አቶ ልደቱ",
+        "context_redacted": "ጠቅላይሚኒስትሩ አገር የመምራት አቅም የላቸውም [አቶ ልደቱ] አያሌው"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "ኮሎኔል አብይ",
+        "context_redacted": "...ጮቤ ሲረግጥ አፈ ቅቤው መርዘኛ እባብ [ኮሎኔል አብይ] አህመድን ተካለት ፀሎት ያስፈልጋል !"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "አቶ ለማ",
+        "context_redacted": "...መሠረታዊ አይደለም የቅደም ተከተል ጉዳይ እንጂ፣ [አቶ ለማ] አስቀድመን መደመርን በኦሮሚያ እንተግብረው ሲሉ ዶ/ር..."
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "ዶ/ር አበይ",
+        "context_redacted": "...ለማ አስቀድመን መደመርን በኦሮሚያ እንተግብረው ሲሉ [ዶ/ር አበይ] በመላ ኢትዮጵያ እየተገበሩት…"
+      },
+      {
+        "split": "afrisenti_train",
+        "match": "ዶ/ር ዐቢይ",
+        "context_redacted": "ባለፈው ራሱ አንዱ ተስብሳቢ ለ [ዶ/ር ዐቢይ] ይቺን ስጥልኝ ብሎ የሆነ ዶክመት ሲሰጠው..."
+      }
+    ]
+  }
+}

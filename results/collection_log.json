@@ -1,0 +1,108 @@
+{
+  "method": "YouTube Data API v3 (commentThreads.list, top-level comments, anonymized)",
+  "use_langid": false,
+  "max_comments_per_video": 150,
+  "date_range": {
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16"
+  },
+  "number_of_videos": 6,
+  "comments_fetched": 799,
+  "comments_kept_before_dedup": 184,
+  "duplicates_dropped": 0,
+  "comments_kept": 184,
+  "rejected_counts_by_reason": {
+    "low_ethiopic_ratio": 491,
+    "too_few_words": 55,
+    "no_letters": 42,
+    "tigrinya_marker": 6,
+    "too_much_latin": 21
+  },
+  "per_video": [
+    {
+      "video_id": "ir5H0_BYJmo",
+      "video_topic": "food_challenge",
+      "fetched": 150,
+      "kept": 39,
+      "rejected_by_reason": {
+        "low_ethiopic_ratio": 65,
+        "too_few_words": 23,
+        "no_letters": 21,
+        "tigrinya_marker": 1,
+        "too_much_latin": 1
+      },
+      "error": null
+    },
+    {
+      "video_id": "VQogLEkDOqM",
+      "video_topic": "school_debate",
+      "fetched": 150,
+      "kept": 34,
+      "rejected_by_reason": {
+        "too_much_latin": 10,
+        "low_ethiopic_ratio": 94,
+        "too_few_words": 7,
+        "no_letters": 5
+      },
+      "error": null
+    },
+    {
+      "video_id": "xfDb8XSUtq8",
+      "video_topic": "dating_show",
+      "fetched": 150,
+      "kept": 16,
+      "rejected_by_reason": {
+        "low_ethiopic_ratio": 119,
+        "no_letters": 6,
+        "too_few_words": 5,
+        "too_much_latin": 3,
+        "tigrinya_marker": 1
+      },
+      "error": null
+    },
+    {
+      "video_id": "01qHsz6ORCY",
+      "video_topic": "dating_show",
+      "fetched": 49,
+      "kept": 11,
+      "rejected_by_reason": {
+        "low_ethiopic_ratio": 33,
+        "too_few_words": 2,
+        "too_much_latin": 2,
+        "no_letters": 1
+      },
+      "error": null
+    },
+    {
+      "video_id": "rx3U8drsRvI",
+      "video_topic": "dating_show",
+      "fetched": 150,
+      "kept": 21,
+      "rejected_by_reason": {
+        "low_ethiopic_ratio": 116,
+        "too_much_latin": 4,
+        "no_letters": 3,
+        "too_few_words": 6
+      },
+      "error": null
+    },
+    {
+      "video_id": "XqGJoBz0eLE",
+      "video_topic": "dating_show",
+      "fetched": 150,
+      "kept": 63,
+      "rejected_by_reason": {
+        "low_ethiopic_ratio": 64,
+        "no_letters": 6,
+        "too_few_words": 12,
+        "tigrinya_marker": 4,
+        "too_much_latin": 1
+      },
+      "error": null
+    }
+  ],
+  "outputs": {
+    "unlabeled_csv": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\data\\self_collected\\youtube_unlabeled.csv",
+    "rejected_samples_csv": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\results\\rejected_samples.csv"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "self_collected_included": false,
+  "aggregate": {
+    "total_rows_scanned": 9480,
+    "rows_affected": 1245,
+    "pii_counts": {
+      "email": 0,
+      "url": 0,
+      "phone": 0,
+      "handle": 1861
+    }
+  },
+  "per_split": {
+    "afrisenti_train": {
+      "total_rows_scanned": 5984,
+      "rows_affected": 0,
+      "total_pii_matches": 0,
+      "pii_counts": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      },
+      "rows_affected_by_type": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      }
+    },
+    "afrisenti_val": {
+      "total_rows_scanned": 1497,
+      "rows_affected": 0,
+      "total_pii_matches": 0,
+      "pii_counts": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      },
+      "rows_affected_by_type": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 0
+      }
+    },
+    "afrisenti_test": {
+      "total_rows_scanned": 1999,
+      "rows_affected": 1245,
+      "total_pii_matches": 1861,
+      "pii_counts": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 1861
+      },
+      "rows_affected_by_type": {
+        "email": 0,
+        "url": 0,
+        "phone": 0,
+        "handle": 1245
+      }
+    }
+  },
+  "redacted_examples": {
+    "email": [],
+    "url": [],
+    "phone": [],
+    "handle": [
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ክብር እና ምስጋና ለዓለማት ፈጣሪ ይሁን'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ሲሆን ሲሆን ወንድ ትወልጅያለሽ ሳይሆ ሳይሆን ሴት ትወልጃለሽ አለ መለስ . What a stupid analysis . And posted it here . ጅልነትህ ገደብ'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ለአድዋ ተወላጅ ስልጣን ሲባል የእንደርታው እና የተንቤኑ ተወላጅ መሞት ያሳዝናል : ህውሃት ሲመቸው ዞር ብሎ አያያችሁም'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> የክተት ጥሪ ውጠት ማምጣት እንዳልቻለ እና አውንም ውጠት ልያመጣ እንደማይችል አንዱ <USER> ወጠጤ <USER> ተናገረ።'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'ሶማሊያ የአሜሪካ እና የእንግሊዝ የተቀነባበረ መፈንቅለ መንግስት አሸንፋለች። <USER> አህመድ አሊ የነፃነት በሮችን ከፈተ እና እንደገና አይዘጋም። <USER> 6ኛውን ጎሳ (ኢምፔሪ'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> የከፋ ነገር እንዲገጥማት ፀሎቴ ነው። ይቺ ሴት 110+ ሚሊዮን ህዝብ ላይ ማዕቀብ ለማስጣል ያልፈነቀለችው ድንጋይ የለም። እሱ እኮ አልበቃ ብሏት አየርመንገዱ ላይ በአይናችን እኮ ነው የመጣች.'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> <USER> Wow ሀይሌ ገ/ስላሴ ይህን ያህል ዝግ ጭንቅላት መሆኑን አላቅም ነበር:: ኢትዮጵያ ማለት ለሀይሌ መሬት ብቻ ነው እጅግ ያሳዝናል ??'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> <USER> ይህን የምትለው ሞራል አልባ በአለም ተወዳዳሪ የማይገኝለት ጭፍጨፋና ውድመት በገዛ ወገን ህዝባቸው ላይ የፈፀሙ ፍፁም ጋጠወጥ ነፍሰ ገዳይ የ'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> ምንጭ ዲ/ን ዳንኤል ክብረት ብለው ቢጠቅሱ ጥሩ ነበር'"
+      },
+      {
+        "split": "afrisenti_test",
+        "redacted_text": "'<USER> <USER> <USER> <USER> <USER> <USER> ዝምበል አንተ የሊጥ ሌባ በ60ዎቹ ላይ ቆመው የቀሩትን አጎቶችህን ምከራቸውና ውደ 21ኛው ክፍለ ዘመን ይምጡ::'"
+      }
+    ]
+  },
+  "names_and_honorifics": {
+    "capitalized_latin_two_word_total_matches": 92,
+    "capitalized_latin_two_word_top": [
+      {
+        "pattern": "Abiy Ahmed",
+        "count": 6
+      },
+      {
+        "pattern": "Gebissa Odda",
+        "count": 2
+      },
+      {
+        "pattern": "Justice Affairs",
+        "count": 2
+      },
+      {
+        "pattern": "Advisory Council",
+        "count": 2
+      },
+      {
+        "pattern": "Happy New",
+        "count": 2
+      },
+      {
+        "pattern": "Elias Meseret",
+        "count": 2
+      },
+      {
+        "pattern": "Merera Gudina",
+        "count": 1
+      },
+      {
+        "pattern": "Realtime Photography",
+        "count": 1
+      },
+      {
+        "pattern": "Justin Mouse",
+        "count": 1
+      },
+      {
+        "pattern": "Prof Ezek",
+        "count": 1
+      },
+      {
+        "pattern": "Melas Zena",
+        "count": 1
+      },
+      {
+        "pattern": "Kaayoo Qabna",
+        "count": 1
+      },
+      {
+        "pattern": "Marco Reus",
+        "count": 1
+      },
+      {
+        "pattern": "State Department",
+        "count": 1
+      },
+      {
+        "pattern": "Angelina Jolie",
+        "count": 1
+      },
+      {
+        "pattern": "Playboi Carti",
+        "count": 1
+      },
+      {
+        "pattern": "Show Host",
+        "count": 1
+      },
+      {
+        "pattern": "New Ethiopian",
+        "count": 1
+      },
+      {
+        "pattern": "Wasihune Tesfaye",
+        "count": 1
+      },
+      {
+        "pattern": "Hyderabadi Biryani",
+        "count": 1
+      }
+    ],
+    "latin_honorific_total_matches": 2,
+    "latin_honorific_top": [
+      {
+        "pattern": "Prof Ezek",
+        "count": 1
+      },
+      {
+        "pattern": "PM GOD Bless",
+        "count": 1
+      }
+    ],
+    "amharic_honorific_total_matches": 231,
+    "amharic_honorific_top": [
+      {
+        "pattern": "አቶ ለማ",
+        "count": 21
+      },
+      {
+        "pattern": "ዶ/ር አብይ",
+        "count": 16
+      },
+      {
+        "pattern": "ዶ/ር ዐቢይ",
+        "count": 7
+      },
+      {
+        "pattern": "አቶ ተገኔ",
+        "count": 6
+      },
+      {
+        "pattern": "አቶ ጌታቸው",
+        "count": 5
+      },
+      {
+        "pattern": "አቶ ልደቱ",
+        "count": 4
+      },
+      {
+        "pattern": "ፕሮፌሰር መረራ",
+        "count": 4
+      },
+      {
+        "pattern": "ፕሮፌሰር ብርሃኑ",
+        "count": 4
+      },
+      {
+        "pattern": "አቶ ታዬ",
+        "count": 4
+      },
+      {
+        "pattern": "ወ/ሮ ዳግማዊት",
+        "count": 3
+      },
+      {
+        "pattern": "ዶ/ር ዐብይ",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ አብይ",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ ለማን",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ ወርቁ",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ አንዳርጋቸው",
+        "count": 3
+      },
+      {
+        "pattern": "አቶ ያሬድ",
+        "count": 2
+      },
+      {
+        "pattern": "ዶ/ር አበይ",
+        "count": 2
+      },
+      {
+        "pattern": "አቶ አብዱልሃይ",
+        "count": 2
+      },
+      {
+        "pattern": "ፕሮፌሰር ክራውስ",
+        "count": 2
+      },
+      {
+        "pattern": "አቶ ዮናስ",
+        "count": 2
+      }
+    ]
+  }
+}

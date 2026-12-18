@@ -1,0 +1,109 @@
+{
+  "model": "BERT (Davlan/afro-xlmr-base, class-weighted CrossEntropyLoss)",
+  "labels": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "best_params": {
+    "model_name": "Davlan/afro-xlmr-base",
+    "max_len": 128,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_epochs": 4,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "fp16": true,
+    "class_weights": {
+      "positive": 1.4975,
+      "neutral": 0.6426,
+      "negative": 1.2885
+    }
+  },
+  "val": {
+    "n_samples": 1497,
+    "accuracy": 0.6098864395457582,
+    "macro_f1": 0.6126695416532301,
+    "weighted_f1": 0.61250361394399,
+    "per_class": {
+      "positive": {
+        "precision": 0.6614420062695925,
+        "recall": 0.6336336336336337,
+        "f1": 0.647239263803681,
+        "support": 333
+      },
+      "neutral": {
+        "precision": 0.6957928802588996,
+        "recall": 0.5541237113402062,
+        "f1": 0.6169296987087518,
+        "support": 776
+      },
+      "negative": {
+        "precision": 0.4857142857142857,
+        "recall": 0.7010309278350515,
+        "f1": 0.5738396624472574,
+        "support": 388
+      }
+    },
+    "confusion_matrix": [
+      [
+        211,
+        90,
+        32
+      ],
+      [
+        90,
+        430,
+        256
+      ],
+      [
+        18,
+        98,
+        272
+      ]
+    ]
+  },
+  "test": {
+    "n_samples": 1999,
+    "accuracy": 0.6723361680840421,
+    "macro_f1": 0.599456421820933,
+    "weighted_f1": 0.7067084518180673,
+    "per_class": {
+      "positive": {
+        "precision": 0.7236024844720497,
+        "recall": 0.5319634703196348,
+        "f1": 0.6131578947368421,
+        "support": 438
+      },
+      "neutral": {
+        "precision": 0.2688,
+        "recall": 0.75,
+        "f1": 0.3957597173144876,
+        "support": 224
+      },
+      "negative": {
+        "precision": 0.8963878326996197,
+        "recall": 0.7053103964098728,
+        "f1": 0.7894516534114693,
+        "support": 1337
+      }
+    },
+    "confusion_matrix": [
+      [
+        233,
+        140,
+        65
+      ],
+      [
+        12,
+        168,
+        44
+      ],
+      [
+        77,
+        317,
+        943
+      ]
+    ]
+  }
+}

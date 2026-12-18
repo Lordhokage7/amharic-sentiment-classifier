@@ -1,0 +1,13 @@
+datasets
+pandas
+scikit-learn
+transformers
+torch
+matplotlib
+seaborn
+jupyter
+gradio
+google-api-python-client
+huggingface_hub
+# Optional (for --langid GlotLID filtering in src/lang_filter.py):
+# fasttext-wheel

@@ -1,0 +1,22 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Secrets, API keys, and local environment files
+.env
+.env.*
+*.key
+*.pem
+*api_key*
+secrets.*
+
+# Local labeling helper resume state
+data/self_collected/.youtube_label_skipped.json
+
+# Trained models (too large for GitHub; regenerate with src/baseline.py and src/bert_train.py)
+models/

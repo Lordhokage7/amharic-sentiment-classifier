@@ -1,0 +1,262 @@
+{
+  "dataset": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\data\\self_collected\\youtube_labeled.csv",
+  "n_samples": 183,
+  "labels": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "true_label_counts": {
+    "positive": 25,
+    "neutral": 42,
+    "negative": 116
+  },
+  "models": {
+    "tfidf": {
+      "n_samples": 183,
+      "accuracy": 0.46994535519125685,
+      "macro_f1": 0.41127274290932175,
+      "weighted_f1": 0.4967507899241509,
+      "per_class": {
+        "positive": {
+          "precision": 0.24324324324324326,
+          "recall": 0.36,
+          "f1": 0.2903225806451613,
+          "support": 25
+        },
+        "neutral": {
+          "precision": 0.2835820895522388,
+          "recall": 0.4523809523809524,
+          "f1": 0.3486238532110092,
+          "support": 42
+        },
+        "negative": {
+          "precision": 0.7341772151898734,
+          "recall": 0.5,
+          "f1": 0.5948717948717949,
+          "support": 116
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          9,
+          7
+        ],
+        [
+          9,
+          19,
+          14
+        ],
+        [
+          19,
+          39,
+          58
+        ]
+      ]
+    },
+    "bert": {
+      "n_samples": 183,
+      "accuracy": 0.5792349726775956,
+      "macro_f1": 0.4647123719464145,
+      "weighted_f1": 0.575057163895671,
+      "per_class": {
+        "positive": {
+          "precision": 0.44,
+          "recall": 0.44,
+          "f1": 0.44,
+          "support": 25
+        },
+        "neutral": {
+          "precision": 0.23076923076923078,
+          "recall": 0.21428571428571427,
+          "f1": 0.2222222222222222,
+          "support": 42
+        },
+        "negative": {
+          "precision": 0.7226890756302521,
+          "recall": 0.7413793103448276,
+          "f1": 0.7319148936170212,
+          "support": 116
+        }
+      },
+      "confusion_matrix": [
+        [
+          11,
+          7,
+          7
+        ],
+        [
+          7,
+          9,
+          26
+        ],
+        [
+          7,
+          23,
+          86
+        ]
+      ]
+    }
+  },
+  "per_topic": {
+    "dating_show": {
+      "n_samples": 111,
+      "true_counts": {
+        "positive": 12,
+        "neutral": 12,
+        "negative": 87
+      },
+      "true_distribution": {
+        "positive": 0.10810810810810811,
+        "neutral": 0.10810810810810811,
+        "negative": 0.7837837837837838
+      },
+      "models": {
+        "tfidf": {
+          "accuracy": 0.44144144144144143,
+          "predicted_counts": {
+            "positive": 23,
+            "neutral": 39,
+            "negative": 49
+          },
+          "predicted_distribution": {
+            "positive": 0.2072072072072072,
+            "neutral": 0.35135135135135137,
+            "negative": 0.44144144144144143
+          },
+          "per_class_f1": {
+            "positive": 0.22857142857142856,
+            "neutral": 0.1568627450980392,
+            "negative": 0.6029411764705882
+          }
+        },
+        "bert": {
+          "accuracy": 0.6486486486486487,
+          "predicted_counts": {
+            "positive": 15,
+            "neutral": 23,
+            "negative": 73
+          },
+          "predicted_distribution": {
+            "positive": 0.13513513513513514,
+            "neutral": 0.2072072072072072,
+            "negative": 0.6576576576576577
+          },
+          "per_class_f1": {
+            "positive": 0.37037037037037035,
+            "neutral": 0.11428571428571428,
+            "negative": 0.8125
+          }
+        }
+      }
+    },
+    "food_challenge": {
+      "n_samples": 38,
+      "true_counts": {
+        "positive": 12,
+        "neutral": 20,
+        "negative": 6
+      },
+      "true_distribution": {
+        "positive": 0.3157894736842105,
+        "neutral": 0.5263157894736842,
+        "negative": 0.15789473684210525
+      },
+      "models": {
+        "tfidf": {
+          "accuracy": 0.4473684210526316,
+          "predicted_counts": {
+            "positive": 9,
+            "neutral": 17,
+            "negative": 12
+          },
+          "predicted_distribution": {
+            "positive": 0.23684210526315788,
+            "neutral": 0.4473684210526316,
+            "negative": 0.3157894736842105
+          },
+          "per_class_f1": {
+            "positive": 0.47619047619047616,
+            "neutral": 0.5405405405405406,
+            "negative": 0.2222222222222222
+          }
+        },
+        "bert": {
+          "accuracy": 0.39473684210526316,
+          "predicted_counts": {
+            "positive": 10,
+            "neutral": 5,
+            "negative": 23
+          },
+          "predicted_distribution": {
+            "positive": 0.2631578947368421,
+            "neutral": 0.13157894736842105,
+            "negative": 0.6052631578947368
+          },
+          "per_class_f1": {
+            "positive": 0.5454545454545454,
+            "neutral": 0.32,
+            "negative": 0.3448275862068966
+          }
+        }
+      }
+    },
+    "school_debate": {
+      "n_samples": 34,
+      "true_counts": {
+        "positive": 1,
+        "neutral": 10,
+        "negative": 23
+      },
+      "true_distribution": {
+        "positive": 0.029411764705882353,
+        "neutral": 0.29411764705882354,
+        "negative": 0.6764705882352942
+      },
+      "models": {
+        "tfidf": {
+          "accuracy": 0.5882352941176471,
+          "predicted_counts": {
+            "positive": 5,
+            "neutral": 11,
+            "negative": 18
+          },
+          "predicted_distribution": {
+            "positive": 0.14705882352941177,
+            "neutral": 0.3235294117647059,
+            "negative": 0.5294117647058824
+          },
+          "per_class_f1": {
+            "positive": 0.0,
+            "neutral": 0.47619047619047616,
+            "negative": 0.7317073170731707
+          }
+        },
+        "bert": {
+          "accuracy": 0.5588235294117647,
+          "predicted_counts": {
+            "positive": 0,
+            "neutral": 11,
+            "negative": 23
+          },
+          "predicted_distribution": {
+            "positive": 0.0,
+            "neutral": 0.3235294117647059,
+            "negative": 0.6764705882352942
+          },
+          "per_class_f1": {
+            "positive": 0.0,
+            "neutral": 0.2857142857142857,
+            "negative": 0.6956521739130435
+          }
+        }
+      }
+    }
+  },
+  "outputs": {
+    "self_collected_csv": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\data\\self_collected\\self_collected.csv",
+    "confusion_matrix_png": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\results\\youtube_cm.png",
+    "predictions_csv": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\results\\youtube_preds.csv"
+  }
+}

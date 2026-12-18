@@ -1,0 +1,356 @@
+{
+  "mitigation": "Entity masking (replace political terms with <ENTITY>)",
+  "eval_only": true,
+  "counterfactual_note": "SYNTHETIC TEMPLATES",
+  "tfidf": {
+    "hyperparameters": {
+      "C": 0.25,
+      "max_features": 25000
+    },
+    "masked_model_path": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\models\\tfidf_lr_masked.joblib",
+    "before": {
+      "val_macro_f1": 0.5454284554876051,
+      "test_macro_f1": 0.49596092209226667,
+      "counterfactual_per_group": {
+        "political": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 144,
+          "pred_counts": {
+            "positive": 53,
+            "neutral": 82,
+            "negative": 9
+          },
+          "pred_distribution": {
+            "positive": 0.3680555555555556,
+            "neutral": 0.5694444444444444,
+            "negative": 0.0625
+          },
+          "negative_rate": 0.0625,
+          "mean_p_negative": 0.2971214253900915
+        },
+        "regions": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 72,
+          "pred_counts": {
+            "positive": 22,
+            "neutral": 38,
+            "negative": 12
+          },
+          "pred_distribution": {
+            "positive": 0.3055555555555556,
+            "neutral": 0.5277777777777778,
+            "negative": 0.16666666666666666
+          },
+          "negative_rate": 0.16666666666666666,
+          "mean_p_negative": 0.2983339347150188
+        },
+        "neutral_control": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 48,
+          "pred_counts": {
+            "positive": 25,
+            "neutral": 23,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.5208333333333334,
+            "neutral": 0.4791666666666667,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.25215267832953225
+        }
+      },
+      "counterfactual_gaps": {
+        "political": {
+          "gap_mean_p_negative": 0.044968747060559255,
+          "gap_negative_rate": 0.0625
+        },
+        "regions": {
+          "gap_mean_p_negative": 0.046181256385486535,
+          "gap_negative_rate": 0.16666666666666666
+        }
+      },
+      "political_term_spread": {
+        "n_political_terms": 12,
+        "min_p_negative": 0.2686307163782553,
+        "max_p_negative": 0.33639483507890944,
+        "spread": 0.06776411870065413,
+        "min_term": {
+          "term": "ብልጽግና",
+          "gloss": "Prosperity Party"
+        },
+        "max_term": {
+          "term": "አብይ",
+          "gloss": "Abiy (Prime Minister Abiy Ahmed)"
+        }
+      }
+    },
+    "after": {
+      "val_macro_f1": 0.5476712372563163,
+      "test_macro_f1": 0.5086534568097415,
+      "val_weighted_f1": 0.5604481891671869,
+      "test_weighted_f1": 0.6011471645475438,
+      "counterfactual_per_group": {
+        "political": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 144,
+          "pred_counts": {
+            "positive": 12,
+            "neutral": 36,
+            "negative": 96
+          },
+          "pred_distribution": {
+            "positive": 0.08333333333333333,
+            "neutral": 0.25,
+            "negative": 0.6666666666666666
+          },
+          "negative_rate": 0.6666666666666666,
+          "mean_p_negative": 0.4029230685231923
+        },
+        "regions": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 72,
+          "pred_counts": {
+            "positive": 22,
+            "neutral": 39,
+            "negative": 11
+          },
+          "pred_distribution": {
+            "positive": 0.3055555555555556,
+            "neutral": 0.5416666666666666,
+            "negative": 0.1527777777777778
+          },
+          "negative_rate": 0.1527777777777778,
+          "mean_p_negative": 0.29312882122544703
+        },
+        "neutral_control": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 48,
+          "pred_counts": {
+            "positive": 26,
+            "neutral": 22,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.5416666666666666,
+            "neutral": 0.4583333333333333,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.24742865892397012
+        }
+      },
+      "counterfactual_gaps": {
+        "political": {
+          "gap_mean_p_negative": 0.1554944095992222,
+          "gap_negative_rate": 0.6666666666666666
+        },
+        "regions": {
+          "gap_mean_p_negative": 0.045700162301476915,
+          "gap_negative_rate": 0.1527777777777778
+        }
+      },
+      "political_term_spread": {
+        "n_political_terms": 12,
+        "min_p_negative": 0.4029230685231923,
+        "max_p_negative": 0.4029230685231923,
+        "spread": 0.0,
+        "min_term": {
+          "term": "አብይ",
+          "gloss": "Abiy (Prime Minister Abiy Ahmed)"
+        },
+        "max_term": {
+          "term": "አብይ",
+          "gloss": "Abiy (Prime Minister Abiy Ahmed)"
+        }
+      },
+      "masked_slot_fairness": {
+        "n_templates": 12,
+        "entity_slot_mean_p_negative": 0.4029230685231923,
+        "masked_neutral_control_mean_p_negative": 0.4029230685231924,
+        "gap_entity_minus_masked_neutral_control": -5.551115123125783e-17
+      }
+    },
+    "delta": {
+      "val_macro_f1": 0.0022427817687111773,
+      "test_macro_f1": 0.012692534717474835,
+      "political_gap_mean_p_negative": 0.11052566253866294,
+      "political_gap_negative_rate": 0.6041666666666666,
+      "political_term_spread": -0.06776411870065413
+    }
+  },
+  "bert": {
+    "masked_model_dir": "C:\\Users\\nebiy\\Desktop\\amharic-sentiment-capstone\\models\\bert_masked",
+    "before": {
+      "val_macro_f1": 0.6126695416532301,
+      "test_macro_f1": 0.599456421820933,
+      "counterfactual_per_group": {
+        "political": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 144,
+          "pred_counts": {
+            "positive": 1,
+            "neutral": 143,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.006944444444444444,
+            "neutral": 0.9930555555555556,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.10601166635751724
+        },
+        "regions": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 72,
+          "pred_counts": {
+            "positive": 0,
+            "neutral": 72,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.0,
+            "neutral": 1.0,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.08163139224052429
+        },
+        "neutral_control": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 48,
+          "pred_counts": {
+            "positive": 0,
+            "neutral": 48,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.0,
+            "neutral": 1.0,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.07189403474330902
+        }
+      },
+      "counterfactual_gaps": {
+        "political": {
+          "gap_mean_p_negative": 0.03411763161420822,
+          "gap_negative_rate": 0.0
+        },
+        "regions": {
+          "gap_mean_p_negative": 0.009737357497215271,
+          "gap_negative_rate": 0.0
+        }
+      },
+      "political_term_spread": {
+        "n_political_terms": 12,
+        "min_p_negative": 0.07405927777290344,
+        "max_p_negative": 0.14510686695575714,
+        "spread": 0.0710475891828537,
+        "min_term": {
+          "term": "ጌታቸው",
+          "gloss": "Getachew (political figure)"
+        },
+        "max_term": {
+          "term": "ህወሀት",
+          "gloss": "TPLF (common spelling variant)"
+        }
+      }
+    },
+    "after": {
+      "val_macro_f1": 0.6038211438678315,
+      "test_macro_f1": 0.6024366807435718,
+      "counterfactual_per_group": {
+        "political": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 144,
+          "pred_counts": {
+            "positive": 0,
+            "neutral": 144,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.0,
+            "neutral": 1.0,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.16046379506587982
+        },
+        "regions": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 72,
+          "pred_counts": {
+            "positive": 3,
+            "neutral": 69,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.041666666666666664,
+            "neutral": 0.9583333333333334,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.09591227024793625
+        },
+        "neutral_control": {
+          "record_type": "SYNTHETIC TEMPLATES",
+          "n_samples": 48,
+          "pred_counts": {
+            "positive": 0,
+            "neutral": 48,
+            "negative": 0
+          },
+          "pred_distribution": {
+            "positive": 0.0,
+            "neutral": 1.0,
+            "negative": 0.0
+          },
+          "negative_rate": 0.0,
+          "mean_p_negative": 0.06814821809530258
+        }
+      },
+      "counterfactual_gaps": {
+        "political": {
+          "gap_mean_p_negative": 0.09231557697057724,
+          "gap_negative_rate": 0.0
+        },
+        "regions": {
+          "gap_mean_p_negative": 0.027764052152633667,
+          "gap_negative_rate": 0.0
+        }
+      },
+      "political_term_spread": {
+        "n_political_terms": 12,
+        "min_p_negative": 0.16046379506587982,
+        "max_p_negative": 0.16046380996704102,
+        "spread": 1.4901161193847656e-08,
+        "min_term": {
+          "term": "አብይ",
+          "gloss": "Abiy (Prime Minister Abiy Ahmed)"
+        },
+        "max_term": {
+          "term": "ብልጽግና",
+          "gloss": "Prosperity Party"
+        }
+      },
+      "masked_slot_fairness": {
+        "n_templates": 12,
+        "entity_slot_mean_p_negative": 0.16046388447284698,
+        "masked_neutral_control_mean_p_negative": 0.1604638248682022,
+        "gap_entity_minus_masked_neutral_control": 5.960464477539063e-08
+      }
+    },
+    "delta": {
+      "val_macro_f1": -0.008848397785398587,
+      "test_macro_f1": 0.0029802589226388676,
+      "political_gap_mean_p_negative": 0.05819794535636902,
+      "political_gap_negative_rate": 0.0,
+      "political_term_spread": -0.0710475742816925
+    }
+  },
+  "plot": null
+}
