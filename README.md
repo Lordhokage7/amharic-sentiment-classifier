@@ -2,7 +2,7 @@
 
 ## Overview
 
-This capstone project builds, evaluates, and ethically audits two sentiment analysis models (`positive`, `neutral`, `negative`) for Amharic (Ge'ez script):
+This project builds, evaluates and audits two sentiment analysis models (`positive`, `neutral`, `negative`) for Amharic (Ge'ez script):
 1. **Baseline**: TF-IDF (`char_wb` 2-5 + word 1-2) + balanced Logistic Regression (`src/baseline.py`)
 2. **Deep Learning**: Fine-tuned Afro-XLMR (`Davlan/afro-xlmr-base`, `src/bert_train.py`)
 
